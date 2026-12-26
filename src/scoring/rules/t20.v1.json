@@ -1,0 +1,5 @@
+{
+  "_note": "Versioned T20 points config. Seed values must be verified against the official Dream11 point system before go-live. See docs/PLAN.md.",
+  "version": "t20.v1",
+  "format": "T20"
+}
